@@ -1,0 +1,12 @@
+<div class="hotels-container">
+  <h2>Available Hotels</h2>
+
+  <div class="hotel-card" *ngFor="let hotel of hotels">
+    <img src="https://source.unsplash.com/400x200/?hotel,{{hotel.city}}" alt="{{hotel.name}}">
+    <div class="hotel-info">
+      <h3>{{ hotel.name }}</h3>
+      <p>{{ hotel.city }} - ${{ hotel.price }}</p>
+      <a [routerLink]="['/hotels', hotel.id]">View Details</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,104 @@
+<header class="header">
+  <div class="top-nav">
+    <div class="logo" routerLink="/home">EasySet24</div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search destinations..." />
+    </div>
+
+    <div class="user-controls">
+      <span class="currency">🇬🇧 USD</span>
+      <button class="account-btn" routerLink="/profile">
+        My Account
+      </button>
+    </div>
+  </div>
+
+  <nav class="category-tabs">
+    <button routerLink="/home">Trip</button>
+    <button class="active">% Deals</button>
+    <button routerLink="/hotels">Hotels</button>
+    <button>Flight</button>
+    <button>Apartment</button>
+    <button>Camper</button>
+  </nav>
+</header>
+
+<main class="content">
+  <h2>My Favourite Hotels</h2>
+
+  <div class="hotel-grid">
+    <div
+      class="hotel-card"
+      routerLink="/hotel-details"
+    >
+      <div class="hotel-image">
+        <img
+          src="https://via.placeholder.com/400x250"
+          alt="Hotel"
+        />
+        <span class="heart">♥</span>
+      </div>
+
+      <div class="hotel-info">
+        <h3>Radisson Blu</h3>
+        <p class="location">📍 Amsterdam, Netherlands</p>
+
+        <p class="price">
+          $140 <span class="discount">-10%</span>
+        </p>
+
+        <p class="tax">
+          Includes taxes and charges
+        </p>
+
+        <span class="badge">
+          Trip Sustainable Level 3
+        </span>
+
+        <div class="action">
+          View details →
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-columns">
+    <div>
+      <h4>About Us</h4>
+      <p>Our Story</p>
+      <p>Work With Us</p>
+    </div>
+
+    <div>
+      <h4>We Offer</h4>
+      <p>Best Deals</p>
+      <p>Trip Sponsorship</p>
+    </div>
+
+    <div>
+      <h4>Headquarters</h4>
+      <p>England</p>
+      <p>France</p>
+    </div>
+
+    <div>
+      <h4>Activities</h4>
+      <p>Camping</p>
+      <p>Tour Leading</p>
+    </div>
+
+    <div>
+      <h4>Service</h4>
+      <p>Ask Online</p>
+      <p>Report Error</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© EasySet24 2024</p>
+    <span>VISA · Mastercard · PayPal</span>
+  </div>
+</footer>

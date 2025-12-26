@@ -1,0 +1,184 @@
+:root {
+  --primary-blue: #0066cc;
+  --text-dark: #333;
+  --light-gray: #f4f4f4;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f9fa;
+}
+
+/* HEADER */
+header {
+  background: #fff;
+  padding: 15px 5%;
+  border-bottom: 1px solid #eee;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary-blue);
+  cursor: pointer;
+}
+
+.main-search {
+  width: 300px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.account {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.tabs button {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 8px 22px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: var(--primary-blue);
+  color: #fff;
+  border-color: var(--primary-blue);
+}
+
+/* SEARCH */
+.search-container {
+  background: #fff;
+  padding: 30px 5%;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px;
+  border-right: 1px solid #eee;
+}
+
+.input-group span {
+  font-size: 12px;
+  color: #777;
+}
+
+.btn-search {
+  background: var(--primary-blue);
+  color: #fff;
+  border: none;
+  padding: 0 30px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.main-layout {
+  display: flex;
+  gap: 30px;
+  padding: 25px 5%;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+}
+
+.map-box {
+  height: 150px;
+  background: #ddd;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* RESULTS */
+.results {
+  flex: 1;
+}
+
+.hotel-card-horizontal {
+  display: flex;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.hotel-card-horizontal img {
+  width: 260px;
+  object-fit: cover;
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  width: 100%;
+}
+
+.details-right {
+  text-align: right;
+  border-left: 1px solid #eee;
+  padding-left: 20px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.discount {
+  background: #fee2e2;
+  color: #ef4444;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.btn-availability {
+  margin-top: 12px;
+  background: var(--primary-blue);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}

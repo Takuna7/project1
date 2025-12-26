@@ -1,0 +1,47 @@
+<div class="login-page">
+  <header class="navbar">
+    <div class="logo">EasySet 24</div>
+    <div class="nav-icons">
+      <span class="flag">🇬🇧</span>
+      <span class="help-icon">?</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="image-section">
+        <img src="https://www.eminent.com/cdn/shop/articles/How_to_Pack_a_Suitcase_Like_a_Pro_9c7b0060-441a-4a2f-9210-cc3e3a8c71b4.jpg?v=1740768825&width=1080" alt="Travel Suitcase">
+      </div>
+
+      <div class="form-section">
+        <h2>Login</h2>
+        <form [formGroup]="form" (ngSubmit)="submit()">
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" placeholder="Easyset24@gmail.com" formControlName="email" required>
+          </div>
+
+          <div class="input-group password-wrapper">
+            <label>Password</label>
+            <input type="password" placeholder="********" formControlName="password" required>
+            <span class="toggle-password">👁️</span>
+          </div>
+
+          <button type="submit" class="register-btn">Login</button>
+
+          <p class="login-link">
+            Don't have an account? <a routerLink="/register">Register</a>
+          </p>
+
+          <div class="divider">Or</div>
+
+          <div class="social-icons">
+            <button class="social-btn facebook"><i class="fab fa-facebook-f"></i></button>
+            <button class="social-btn apple"><i class="fab fa-apple"></i></button>
+            <button class="social-btn google"><i class="fab fa-google"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+</div>

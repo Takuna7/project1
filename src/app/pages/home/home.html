@@ -1,0 +1,115 @@
+<header>
+  <div class="top-nav">
+    <div class="logo" routerLink="/home">EasySet24</div>
+
+    <input
+      type="text"
+      class="main-search"
+      placeholder="Search..."
+    />
+
+    <div class="nav-icons">
+      🇬🇧 $
+      <span class="account" routerLink="/profile">👤 Your Account</span>
+    </div>
+  </div>
+
+  <nav class="tabs">
+    <button>Trip</button>
+    <button>Deals</button>
+    <button class="active">Hotel</button>
+    <button>Flight</button>
+  </nav>
+</header>
+
+<section class="search-container">
+  <h2>Where Is Your Next Dream Place?</h2>
+
+  <div class="search-form">
+    <div class="input-group">
+      <span>Place</span>
+      <input type="text" value="Gothenburg">
+    </div>
+
+    <div class="input-group">
+      <span>VIP</span>
+      <select>
+        <option>Loyalty Gifts</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <span>Passengers</span>
+      <input type="text" value="2 Adults, 2 Children">
+    </div>
+
+    <div class="input-group">
+      <span>Check-in</span>
+      <input type="text" value="13 Dec 2023">
+    </div>
+
+    <button class="btn-search">Search</button>
+  </div>
+</section>
+
+<div class="main-layout">
+  <aside class="sidebar">
+    <div class="map-box">🗺️ View on Map</div>
+
+    <div class="filter-section">
+      <h3>Filter By</h3>
+
+      <div class="filter-group">
+        <label>Your Budget Per Night</label>
+        <input type="range">
+      </div>
+
+      <div class="filter-group">
+        <label>Popular Filters</label>
+        <label><input type="checkbox"> Breakfast Included</label>
+        <label><input type="checkbox" checked> Free Cancellation</label>
+        <label><input type="checkbox"> Pool</label>
+      </div>
+    </div>
+  </aside>
+
+  <section class="results">
+    <div class="results-header">
+      <h3>Gothenburg: 123 properties found</h3>
+      <select>
+        <option>Sort By: Our Top Picks</option>
+      </select>
+    </div>
+
+    <!-- HOTEL CARD -->
+    <div
+      class="hotel-card-horizontal"
+      *ngFor="let hotel of hotels"
+    >
+      <img [src]="hotel.img" alt="Hotel">
+
+      <div class="card-details">
+        <div class="details-left">
+          <h4>{{ hotel.name }}</h4>
+          <p>📍 Located in Downtown, 500m from shore</p>
+          <p class="rating">
+            {{ hotel.rating }} ({{ hotel.reviews }} reviews)
+          </p>
+        </div>
+
+        <div class="details-right">
+          <span class="discount">{{ hotel.off }} Off</span>
+          <p class="price">{{ hotel.price }}</p>
+
+          <!-- ✅ WORKING NAVIGATION -->
+          <button
+            class="btn-availability"
+            routerLink="/hotel-details"
+          >
+            See Availability
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
